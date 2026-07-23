@@ -1,0 +1,10 @@
+project_id = "dfslgukhqmtesawkbmbg"
+
+[functions.voice-transcribe]
+verify_jwt = true
+
+[functions.maria-memorize]
+verify_jwt = true
+
+[functions.kb-ingest]
+verify_jwt = true

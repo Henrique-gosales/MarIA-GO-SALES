@@ -1,0 +1,1 @@
+REVOKE ALL ON FUNCTION public.snapshot_kb_version() FROM PUBLIC, anon, authenticated;
